@@ -26,6 +26,8 @@ All records are from Nebraska counties unless otherwise noted; county names are 
 
 # 2026
 
+1. [Cassin's Kingbird <i>Tyrannus vociferans</i>](https://ebird.org/checklist/S392303379) - first county record for <i>Dawson</i> and one of the only records in Nebraska away from the Panhandle; also significant as there were two birds present (Jacob C. Cooper, Justin Rink, Paul Pearson, et al.)
+1. [Olive-sided Flycatcher <i>Contopus cooperi</i>](https://ebird.org/checklist/S392460532) - first county record for <i>Sherman</i> (Paul Pearson, Justin Rink, Jacob C. Cooper, et al.)
 1. [Mississippi Kite <i>Ictinia mississippiensis</i>](https://ebird.org/checklist/S388324877) - first county record for <i>Pawnee</i> (Cody B. McGregor, Jacob C. Cooper)
 1. [Black-billed Cuckoo <i>Coccyzus erythropthalmus</i>](https://ebird.org/checklist/S364270819) - first county record for <i>Burt</i> (Jacob C. Cooper, Paul Pearson)
 1. [Hybrid Western x Eastern Bluebird <i>Sialia occidentalis x sialis</i>](https://ebird.org/checklist/S382059731) being fed by a male Eastern Bluebird and a female Western Bluebird. Second record in the wild of this hybrid combination - <i>Colfax</i>, New Mexico
